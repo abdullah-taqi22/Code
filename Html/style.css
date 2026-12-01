@@ -50,6 +50,12 @@ body {
       margin: auto;
     }
 
+    .testimonial-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
     .testimonial-card {
+      transition: 0.3s;
+      border: none;
       border-radius: 15px;
     }
