@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transition Demo 3</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.css"
+      rel="stylesheet"
+    />
+    <style>
+      .card {
+        transition: transform 0.5s; 
+      }
+      .card:hover {
+        transform: translateY(-20px); 
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="text-primary my-5">Transition Demo 3</h2>
+
+      <div class="card shadow" style="width: 350px">
+        <img
+          src="img/ourteam.jpg"
+          class="card-img-top"
+          alt="Our Team"
+        />
+
+        <div class="card-body">
+          <h5 class="card-title text-warning">Our Team</h5>
+          <p class="card-text text-muted">
+            Meet the talented individuals who make our company great. Our team is dedicated to providing exceptional service and creating innovative solutions for our clients.
+          </p>
+          <a href="#" class="btn btn-primary w-100">Book a Tour</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
