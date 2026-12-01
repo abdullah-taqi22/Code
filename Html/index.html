@@ -1,117 +1,355 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Web  Demo</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.css"
-      rel="stylesheet"
-    />
-    <style>
-      .hero-section {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        background:
-          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4)),
-          url(img/ourteam.jpg);
-        background-size: cover;
-      }
-    </style>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-  </head>
-  <body>
-    <nav class="navbar bg-dark navbar-expand-lg" data-bs-theme="dark">
-      <div class="container">
-        <a class="navbar-brand" href="index1.html"><span class="text-danger fw-bold">FL</span> Academy</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="#">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="#about">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#services">Services</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FL Academy</title>
+
+  <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- nav bar  -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><span class="fw-bold text-danger">FL</span> Academy</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- hero section  -->
+
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="hero-title">
+            Grow Your Brand With Powerful Digital Solutions
+          </h1>
+
+          <p class="lead mt-4">
+            We help businesses grow through Digital Marketing, Graphic Design,
+            and Professional Video Editing.
+          </p>
+
+          <div class="mt-4">
+            <a href="#services" class="btn btn-danger btn-lg me-3">
+              Our Services
+            </a>
+
+            <a href="#contact" class="btn btn-outline-light btn-lg">
+              Get Started
+            </a>
+          </div>
         </div>
       </div>
-    </nav>
+    </div>
+  </section>
 
-    <main>
-      <section id="hero" class="hero-section text-white">
-        <div class="container">
-          <div class="row align-items-center">
-            <div class="col-lg-7">
-              <h1 class="display-4 fw-bolder mb-4">
-                Helping people develop their skills and achieve their goals.
-              </h1>
-              <p class="lead">
-                We provide comprehensive training and support to empower individuals and businesses.
-              </p>
-              <div class="mt-4">
-                <a href="" class="btn btn-danger btn-lg me-3">Our Services</a>
-                <a href="" class="btn btn-outline-light btn-lg">Get Started</a>
-              </div>
+<!-- about section  -->
+
+  <section class="py-5" id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <img src="img/ourteam.jpg" class="img-fluid rounded shadow" alt="Academy Team" />
+        </div>
+
+        <div class="col-lg-6 mt-4 mt-lg-0">
+          <h2 class="section-title">About Us</h2>
+
+          <p>
+            FL Academy is a creative institution focused on helping students
+            develop their skills, build confidence, and achieve their goals.
+          </p>
+
+          <p>
+            Our team combines creativity, knowledge, and technology to provide
+            quality learning experiences and opportunities for students.
+          </p>
+
+          <div class="row mt-4">
+            <div class="col-6">
+              <h3 class="fw-bold text-danger">950+</h3>
+              <p>Projects Completed</p>
+            </div>
+
+            <div class="col-6">
+              <h3 class="fw-bold text-danger">180+</h3>
+              <p>Happy Students</p>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </div>
+  </section>
 
-      <!-- about section -->
-      <section id="about" class="py-5">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-6">
-              <!-- Image -->
-              <img
-                src="https://cdn.pixabay.com/photo/2026/11/02/18/33/music_and_wallpaper-brainstorming-10554601_640.jpg"
-                alt="Pixel Boost Agency Team Members"
-                class="img-fluid rounded shadow"
-              />
+ <!-- service section  -->
+
+<section class="py-5 bg-light" id="services">
+  <div class="container text-center">
+    <h2 class="section-title">Our Services</h2>
+    <p class="mb-5">
+      We provide quality educational services to help students succeed.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card service-card h-100 p-4 shadow-sm">
+          <div class="mb-4">
+            <img
+              src="https://www.udacity.com/blog/wp-content/uploads/2020/06/HTML_Blog-scaled.jpeg"
+              alt="Web Design"
+              class="img-fluid rounded"
+              style="width: 100%; height: 200px; object-fit: cover;"
+            />
+          </div>
+
+          <h4>Web Design</h4>
+          <p>
+            Learn the fundamentals of web design, including HTML, CSS, and
+            responsive design techniques.
+          </p>
+          <a href="#" class="btn btn-danger mt-3">View More Details</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card service-card h-100 p-4 shadow-sm">
+          <div class="mb-4">
+            <img
+              src="https://tse4.mm.bing.net/th/id/OIP.d27A5K4i63BktGDEg25hqAHaEl?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Python Programming"
+              class="img-fluid rounded"
+              style="width: 100%; height: 200px; object-fit: cover;"
+            />
+          </div>
+
+          <h4>Python Programming</h4>
+          <p>
+            Improve your knowledge with modern technology, computer skills,
+            and interactive learning experiences.
+          </p>
+          <a href="#" class="btn btn-danger mt-3">View More Details</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card service-card h-100 p-4 shadow-sm">
+          <div class="mb-4">
+            <img
+              src="https://logos-world.net/wp-content/uploads/2022/07/Java-Logo.png"
+              alt="Java Programming"
+              class="img-fluid rounded"
+              style="width: 100%; height: 200px; object-fit: cover;"
+            />
+          </div>
+
+          <h4>Java Programming</h4>
+          <p>
+            Learn Java programming and develop your skills to create
+            applications and software solutions.
+          </p>
+          <a href="#" class="btn btn-danger mt-3">View More Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- stats section -->
+
+  <section class="stats-section py-5 bg-danger text-white">
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-md-3 col-sm-6 col-6">
+          <h2 class="fw-bold">500K+</h2>
+          <p>Social Reach</p>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-6">
+          <h2 class="fw-bold">350+</h2>
+          <p>Activities</p>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-6">
+          <h2 class="fw-bold">98%</h2>
+          <p>Student Satisfaction</p>
+        </div>
+
+        <div class="col-md-3 col-sm-6 col-6">
+          <h2 class="fw-bold">24/7</h2>
+          <p>Learning Support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- testimonials section  -->
+
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">What Students Say</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card testimonial-card p-4 shadow-sm h-100">
+            <p>
+              "The teachers make learning interesting and help us understand
+              difficult topics easily."
+            </p>
+
+            <h5 class="mt-3 mb-0">Rahul Sharma</h5>
+            <small>Student</small>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card testimonial-card p-4 shadow-sm h-100">
+            <p>
+              "The activities and learning opportunities have helped me
+              improve my confidence."
+            </p>
+
+            <h5 class="mt-3 mb-0">Aisha Khan</h5>
+            <small>Student</small>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card testimonial-card p-4 shadow-sm h-100">
+            <p>
+              "FL Academy provides a great environment for learning
+              and developing new skills."
+            </p>
+
+            <h5 class="mt-3 mb-0">David Roy</h5>
+            <small>Student</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- contact section  -->
+
+  <section class="py-5" id="contact">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Contact Us</h2>
+        <p>Get in touch with FL Academy for more information.</p>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-6">
+          <form
+          action="https://formspree.io/f/xvkanryj"
+        method="POST">
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Name" />
             </div>
-            <div class="col-lg-6 mt-5">
-              <h2 class="fw-bold mb-3">About Us</h2>
-              <p>
-                Future Leaders academy is a leading digital marketing agency dedicated to helping businesses thrive in the online world.
-              </p>
-              <p>
-                Our team combines creativity, strategy, and technology to
-                deliver impactful marketing campaigns, eye-catching designs, and
-                engaging videos.
-              </p>
-              <div class="row mt-4">
-                <div class="col-6">
-                  <h3 class="text-primary fw-bold">730+</h3>
-                  <p>Projects Completed</p>
-                </div>
 
-                <div class="col-6">
-                  <h3 class="text-primary fw-bold">620+</h3>
-                  <p>Happy Clients</p>
-                </div>
-              </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Your Email" />
+            </div>
+
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Subject" />
+            </div>
+
+            <div class="mb-3">
+              <textarea class="form-control" rows="5" placeholder="Your Message"></textarea>
+            </div>
+
+            <button class="btn btn-danger btn-lg">Send Message</button>
+          </form>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="p-4 bg-light rounded shadow-sm mt-4 mt-lg-0">
+            <h4>Academy Information</h4>
+
+            <p class="mt-4">
+              <i class="bi bi-geo-alt-fill text-danger"></i>
+              Bhatkal, Karnataka, India
+            </p>
+
+            <p>
+              <i class="bi bi-envelope-fill text-danger"></i>
+              info@flacademy.com
+            </p>
+
+            <p>
+              <i class="bi bi-telephone-fill text-danger"></i>
+              +91 95900 95974
+            </p>
+
+            <div class="mt-4">
+              <a href="https://www.facebook.com/FLAcademy" class="btn btn-primary me-2">
+                <i class="bi bi-facebook"></i>
+              </a>
+
+              <a href="https://www.instagram.com/_taqiii_21/" class="btn btn-danger me-2">
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/company/flacademy" class="btn btn-primary me-2">
+                <i class="bi bi-linkedin"></i>
+              </a>
+
+              <a href="https://www.youtube.com/@taqii_21" class="btn btn-danger">
+                <i class="bi bi-youtube"></i>
+              </a>
             </div>
           </div>
         </div>
-      </section>
-    </main>
-  </body>
+      </div>
+    </div>
+  </section>
+
+<!-- footer section  -->
+
+  <footer class="footer py-4">
+    <div class=" text-center bg-dark text-white py-4">
+      <p class="mb-0">© 2026 <span class="fw-bold text-danger">FL</span>  Academy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
 </html>

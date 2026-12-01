@@ -1,0 +1,55 @@
+body {
+      font-family: Arial, sans-serif;
+    }
+
+    .hero-section {
+      background:
+        linear-gradient(rgba(0.3
+        , 0, 0, 0.6), rgba(0, 0, 0, 0.3)),
+        url("https://media.istockphoto.com/id/684079004/photo/concentrated-office-workers-in-work.jpg?s=612x612&w=0&k=20&c=dlCKs0Ce20vqjSF93iRbprjEqX0Xo1fsAwJwiieHPJU="); 
+      background-size: cover;
+      /* background-position: center; */
+      min-height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: bold;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .service-card {
+      transition: 0.3s;
+      border: none;
+      border-radius: 15px;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .icon-box {
+      width: 80px;
+      height: 80px;
+      background: #0d6efd;
+      color: white;
+      font-size: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      margin: auto;
+    }
+
+    .testimonial-card {
+      border-radius: 15px;
+    }
